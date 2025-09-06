@@ -1,0 +1,6 @@
+{
+    "require": {
+        "phpoffice/phpspreadsheet": "3.7.0",
+        "phpoffice/phpword": "^1.3"
+    }
+}

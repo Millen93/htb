@@ -1,0 +1,4 @@
+<FilesMatch "(^composer\.(json|lock)$|^\.env$|^\.git|^\.htaccess$)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
